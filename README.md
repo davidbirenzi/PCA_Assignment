@@ -1,4 +1,8 @@
 PCA Assignment: Life Expectancy Dataset
+
+This repository contains a Google Colab notebook that demonstrates Principal Component Analysis (PCA) on the Life Expectancy dataset.
+
+
 The notebook performs the following tasks:
 
 1. Loads the Life Expectancy dataset and handles missing values.
