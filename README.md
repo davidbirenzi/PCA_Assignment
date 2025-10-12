@@ -1,7 +1,5 @@
-# PCA Assignment: Life Expectancy Dataset
-
-## Description
-This repository contains a completed notebook implementing **Principal Component Analysis (PCA)** from scratch using **NumPy**. The notebook performs the following tasks:
+PCA Assignment: Life Expectancy Dataset
+The notebook performs the following tasks:
 
 1. Loads the Life Expectancy dataset and handles missing values.
 2. Standardizes numeric features (mean = 0, standard deviation = 1).
@@ -13,12 +11,11 @@ This repository contains a completed notebook implementing **Principal Component
 8. Visualizes the original data and the PCA-reduced data.
 9. Includes explanations of the PCA effects.
 
----
 
-## Files
+Files
 - life expectancy.ipynb — The main Colab notebook with all code cells 
 
-## How to Run
+How to Run it
 1. Open the notebook in Google Colab.
 2. Upload the life expectancy.csv dataset when prompted.
 3. Run all cells sequentially to reproduce the results:
@@ -29,15 +26,5 @@ This repository contains a completed notebook implementing **Principal Component
    - Data projection and visualization
 4. Review plots to compare the original and PCA-reduced data.
 
----
-
-## Notes
-- All steps are implemented using **NumPy only** (no sklearn).
-- Missing values in the dataset are filled using **column means**.
-- The first 8 principal components retain ~91.5% of the original variance.
-- Visualizations show how PCA preserves the data structure while reducing dimensionality.
-
----
-
-## Author
+Author
 David Birenzi
